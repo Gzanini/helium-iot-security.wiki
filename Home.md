@@ -6,7 +6,7 @@ Este projeto explora o uso da **Rede Blockchain Helium** combinada com o protoco
 
 ## 📚 Seções da Wiki
 
-- [Visão Geral do Projeto](Visão Geral do Projeto)
+- [Visão Geral do Projeto](./Visão-Geral-do-Projeto)
 - [Componentes e Montagem dos Circuitos](Componentes-e-Montagem)
 - [Firmware e Formato dos Dados](Firmware-e-Payload)
 - [Integração com a Rede Helium](Rede-Helium)
