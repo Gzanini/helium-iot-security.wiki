@@ -7,13 +7,14 @@ Este projeto explora o uso da **Rede Blockchain Helium** combinada com o protoco
 ## 📚 Seções da Wiki
 
 - [Visão Geral do Projeto](./Visão-Geral-do-Projeto)
+- [Etapas do Projeto](./Etapas-do-Projeto)
+- [Implementação (documentação completa)](./Implementação)
 - [Componentes e Montagem dos Circuitos](./Componentes-e-Montagem-dos-Circuitos)
 - [Firmware e Formato dos Dados](./Firmware-e-Formato-dos-Dados)
 - [Integração com a Rede Helium](./Integração-com-a-Rede-Helium)
-- [Envio e Armazenamento com TagoIO](Integracao-TagoIO)
-- [Scripts de Análise](Scripts-Analise)
-- [Testes Realizados](Testes)
-- [Comparativo com GCP (etapa inicial)](Comparativo-GCP)
+- [Integração com a TagoIO](Integracao-com-a-TagoIO)
+- [Testes Realizados](Testes-Realizados)
+- [Erros Conhecidos](Erros-Conhecidos)
 
 
 👨‍🔬 Projeto desenvolvido como parte do Trabalho de Conclusão de Curso de Engenharia da Computação – Unisinos – 2025.
