@@ -10,7 +10,6 @@ Este projeto explora o uso da **Rede Blockchain Helium** combinada com o protoco
 - [Etapas do Projeto](./Etapas-do-Projeto)
 - [Arquitetura da Solução](./Arquitetura-da-Solução)
 - [Etapas do Projeto](./Etapas-do-Projeto)
-- [Implementação (documentação completa)](./Implementação)
 - [Componentes e Montagem dos Circuitos](./Componentes-e-Montagem-dos-Circuitos)
 - [Firmware e Formato dos Dados](./Firmware-e-Formato-dos-Dados)
 - [Rede Helium - Sustentação e Monitoramento](./Sustentação-e-Monitoramento-Rede-Helium)
