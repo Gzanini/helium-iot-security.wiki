@@ -1,5 +1,3 @@
-# 📘 Visão Geral do Projeto
-
 Este projeto propõe a construção de uma solução IoT segura e eficiente baseada em comunicação de longo alcance e baixo consumo energético utilizando:
 
 - 🌐 **Rede Helium**: uma infraestrutura descentralizada com base em blockchain e gateways públicos
