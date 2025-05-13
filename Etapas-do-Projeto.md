@@ -14,7 +14,7 @@ Abaixo estão listadas as principais etapas que estruturaram o desenvolvimento d
 - Estruturação da comunicação via LoRaWAN utilizando a rede Helium.
 - Escolha da TagoIO como plataforma de recepção e análise dos dados.
 
-> Cuidados: garantir compatibilidade entre sensores, módulos e rede LoRa; reduzir dependências.
+> Cuidados: garantir compatibilidade entre sensores, módulos e rede LoRaWAN; reduzir dependências.
 
 ## 3. Desenvolvimento do Firmware
 
