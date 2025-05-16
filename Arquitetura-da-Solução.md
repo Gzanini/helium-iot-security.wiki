@@ -1,6 +1,6 @@
-A arquitetura do projeto **Helium IoT Security** foi pensada para ser modular, de baixo consumo energético e com uso de infraestrutura descentralizada. A solução permite a coleta de dados ambientais e energéticos via dispositivos LoRaWAN, envio por meio da rede Helium, processamento no TagoIO e visualização em tempo real.
+A arquitetura do projeto Helium IoT Security foi pensada para ser modular, de baixo consumo energético e com uso de infraestrutura descentralizada. A solução permite a coleta de dados ambientais e energéticos via dispositivos LoRaWAN, envio por meio da rede Helium, processamento no TagoIO e visualização em tempo real.
 
-## 🔄 Etapas da Comunicação
+## Etapas da Comunicação
 
 O pipeline de dados segue as etapas abaixo:
 
@@ -16,24 +16,24 @@ O pipeline de dados segue as etapas abaixo:
 
 - Os dados LoRaWAN são recebidos por gateways públicos da rede Helium.
 - A rede valida a cobertura e entrega os pacotes com segurança.
-- Utiliza-se o modo **OTAA** para autenticação dos dispositivos.
+- Utiliza-se o modo OTAA para autenticação dos dispositivos.
 
 ### 3. Webhook → TagoIO
 
-- No console da Helium, é configurado um **Webhook** para enviar os dados recebidos diretamente para o TagoIO.
+- No console da Helium, é configurado um Webhook para enviar os dados recebidos diretamente para o TagoIO.
 - O Webhook age como ponte entre a rede LoRaWAN e a plataforma de nuvem.
 
 
 ### 4. Plataforma TagoIO
 
 - Os dados chegam no bucket do dispositivo correspondente.
-- **Scripts de análise (Analysis)** processam o payload e extraem variáveis como:
+- Scripts de análise (Analysis) processam o payload e extraem variáveis como:
   - `temperature`, `humidity`, `consumo_Wh`, `status`, `horas_ativas_dia`, etc.
 - Os scripts também excluem registros antigos por série e geram métricas agregadas.
 
 ### 5. Dashboards no-code
 
-- As variáveis recebidas são exibidas em **dashboards personalizados no TagoIO**.
+- As variáveis recebidas são exibidas em dashboards personalizados no TagoIO.
 - São exibidas:
   - Séries temporais de temperatura e umidade
   - Gráficos de consumo energético estimado
@@ -59,7 +59,7 @@ O processo de comunicação ocorre em sete etapas principais:
 7. Os dados são recebidos pela plataforma TagoIO, onde são armazenados e exibidos em dashboards em tempo real.
 
 
-## 🔍 Vantagens da Arquitetura
+## Vantagens da Arquitetura
 
 - Sem necessidade de servidor ou infraestrutura própria
 - Alta cobertura geográfica com a rede Helium
