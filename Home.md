@@ -15,4 +15,4 @@ Para mais detalhes técnicos, veja os tópicos abaixo.
 - [TagoIO - Sustentação e Monitoramento](Sustentação-e-Monitoramento-TagoIO )
 
 
-👨‍🔬 Projeto desenvolvido como parte do Trabalho de Conclusão de Curso de Engenharia da Computação – Unisinos – 2025.
+Projeto desenvolvido como parte do Trabalho de Conclusão de Curso de Engenharia da Computação – Unisinos – 2025.
