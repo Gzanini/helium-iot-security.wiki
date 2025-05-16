@@ -1,8 +1,8 @@
 Este projeto propõe a construção de uma solução IoT segura e eficiente baseada em comunicação de longo alcance e baixo consumo energético utilizando:
 
-- 🌐 **Rede Helium**: uma infraestrutura descentralizada com base em blockchain e gateways públicos
-- 📶 **Protocolo LoRaWAN**: voltado para aplicações que exigem baixa taxa de transmissão e grande alcance
-- 📊 **Plataforma TagoIO**: para armazenamento, visualização e análise dos dados enviados
+- **Rede Helium**: uma infraestrutura descentralizada com base em blockchain e gateways públicos
+- **Protocolo LoRaWAN**: voltado para aplicações que exigem baixa taxa de transmissão e grande alcance
+- **Plataforma TagoIO**: para armazenamento, visualização e análise dos dados enviados
 
 
 ## 🎯 Objetivo
@@ -34,20 +34,18 @@ O projeto é dividido em dois circuitos (C1 e C2):
 
 
 
-
 ## 🏗️ Arquitetura Geral
 
 1. Leitura de sensores nos dispositivos embarcados (ESP32)
 2. Envio dos dados via LoRaWAN através da rede Helium
 3. Encaminhamento automático dos dados para o **TagoIO** via Webhook
 4. Execução de **scripts de análise** para monitorar status, consumo, e consistência dos dados
-5. Visualização em **dashboards no-code** com alertas e métricas diárias  
-<!-- Sugestão: inserir diagrama do fluxo completo da comunicação ESP32 → Helium → TagoIO -->
+5. Visualização em dashboards no-code com alertas e métricas diárias  
 
 
 ## 🛡️ Segurança e Eficiência
 
-A proposta destaca o uso da **blockchain Helium** como diferencial de segurança:
+A proposta destaca o uso da blockchain Helium como diferencial de segurança:
 - Imutabilidade dos registros
 - Validação de cobertura via Proof-of-Coverage (PoC)
 - Eliminação de infraestrutura privada
