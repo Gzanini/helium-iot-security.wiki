@@ -2,9 +2,9 @@
 
 Este projeto explora o uso da **Rede Blockchain Helium** combinada com o protocolo **LoRaWAN** para aumentar a segurança e eficiência na coleta de dados em redes IoT. O sistema é composto por dois circuitos integrados com sensores e módulos de comunicação, conectados a uma infraestrutura de nuvem via TagoIO.
 
-📄 Para mais detalhes técnicos, veja os tópicos abaixo.
+Para mais detalhes técnicos, veja os tópicos abaixo.
 
-## 📚 Seções da Wiki
+## Seções da Wiki
 
 - [Visão Geral do Projeto](./Visão-Geral-do-Projeto)
 - [Etapas do Projeto](./Etapas-do-Projeto)
