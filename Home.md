@@ -14,7 +14,6 @@ Este projeto explora o uso da **Rede Blockchain Helium** combinada com o protoco
 - [Firmware e Formato dos Dados](./Firmware-e-Formato-dos-Dados)
 - [Rede Helium - Sustentação e Monitoramento](./Sustentação-e-Monitoramento-Rede-Helium)
 - [TagoIO - Sustentação e Monitoramento](Sustentação-e-Monitoramento-TagoIO )
-- [Testes Realizados](Testes-Realizados)
 
 
 👨‍🔬 Projeto desenvolvido como parte do Trabalho de Conclusão de Curso de Engenharia da Computação – Unisinos – 2025.
