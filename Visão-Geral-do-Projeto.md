@@ -43,7 +43,7 @@ O projeto é dividido em dois circuitos (C1 e C2):
 5. Visualização em dashboards no-code com alertas e métricas diárias  
 
 
-## 🛡️ Segurança e Eficiência
+## Segurança e Eficiência
 
 A proposta destaca o uso da blockchain Helium como diferencial de segurança:
 - Imutabilidade dos registros
