@@ -1,58 +1,65 @@
-Esta página descreve as estratégias de validação, testes e monitoramento contínuo adotadas para garantir o bom funcionamento do projeto **Helium IoT Security** ao longo do tempo.
+A sustentação do projeto com base na **Rede Helium** foi realizada por meio de testes práticos, validações em tempo real e configurações específicas que garantiram a conexão estável dos dispositivos via LoRaWAN, sem a necessidade de gateways próprios.
 
-## 📡 Validação da Conectividade
+### 🔄 OTAA com Feedback Visual
 
-Durante o desenvolvimento, foram criados diversos testes com foco na conexão à **rede Helium**:
+A conexão dos dispositivos foi feita utilizando o modo **OTAA (Over-The-Air Activation)**. Para facilitar o monitoramento em campo, foi implementado um sistema de feedback por LEDs:
 
-- **join_OTAA_test**: Valida a conexão do dispositivo via OTAA.
-- Feedback visual com LEDs:
-  - Verde: join bem-sucedido
-  - Vermelgo: falha de conexão
-- Monitoramento serial com mensagens como:
-  - `AT_JOIN_OK`, `AT_JOIN_ERROR`
+- 🟢 LED verde: conexão realizada com sucesso (`AT_JOIN_OK`)
+- 🔴 LED vermelho: falha de conexão (`AT_JOIN_ERROR`)
 
-Esses testes estão disponíveis na pasta [`firmware/tests`](https://github.com/Gzanini/helium-iot-security/tree/main/tests/firmware)
+A saída serial do ESP32 também foi utilizada para visualização dos eventos da pilha LMIC, como `AT_JOIN_OK`, `AT_JOIN_ERROR`, `AT_OK`.
 
-## 📡 Sub-banda e Frequência
-
-A Helium opera na faixa **UA915**, sendo necessário garantir que os módulos estejam na **Sub-band 2**, compatível com os gateways da rede pública.
-
-- Configuração manual via comando AT (RD49C)
-- Validação com testes como:
-  - `sub-band-check`
-  - `unique-sub-band-test`
-
-> Esse ajuste foi essencial para garantir que os pacotes fossem realmente aceitos pela rede.
-
-## 🧩 Monitoramento no TagoIO
-
-Uma das principais estratégias de sustentação é feita na camada de nuvem, utilizando **scripts de análise no TagoIO**:
-
-### 🧠 Scripts usados para monitoramento:
-
-- **register_last_update_time**  
-  Armazena o horário da última leitura recebida (`last_success`).
-
-- **daily_status_and_message_counter**  
-  Verifica se houve mensagens no dia e define o status do sensor como `Ativo` ou `Inativo`.
-
-- **count_daily_messages**  
-  Soma todas as mensagens recebidas por dia, com controle de série (`total_messages_today`).
-
-> Esses scripts facilitam a identificação de interrupções na comunicação sem a necessidade de monitoramento manual contínuo.
+![image](https://github.com/user-attachments/assets/69b911b4-8d0a-4e35-8802-29592a7efb34)
 
 
-## 🔔 Alertas e Falhas
 
-Com base nas variáveis monitoradas, é possível configurar alertas no próprio TagoIO, como por exemplo:
+### 📡 Configuração de Frequência e Sub-banda
 
-- Enviar e-mail se `status = Inativo`
-- Acionar notificação se `total_messages_today = 0`
+A Rede Helium opera na banda **AU915**, dividida em sub-bandas. Após diversos testes, a **sub-banda 2** foi a única que resultou em join bem-sucedido com gateways públicos no Brasil.
 
-Essas configurações ajudam na sustentação em ambientes reais, permitindo resposta rápida em caso de falhas.
+O módulo **Radioenge RD49C** foi configurado manualmente com o seguinte comando:
 
-## ✅ Resumo
+```
+AT+CHMASK=00FF:0000:0000:0000:0002:0000
+```
 
-- A sustentação do projeto é baseada em uma combinação de testes locais (firmware) e análise na nuvem (TagoIO)
-- A rede Helium se mostrou estável e confiável durante os testes
-- A estrutura modular permite expansão futura com pouco esforço
+Esse ajuste foi essencial para alinhar a frequência do dispositivo aos canais aceitos pela rede Helium.
+
+
+### 🧪 Testes de Join e Diagnóstico
+
+- Foram realizadas **mais de 140 tentativas** até que o primeiro join fosse aceito.
+- O erro `UPLINK_MIC` foi resolvido após ajustes nas chaves OTAA (DevEUI, AppEUI, AppKey).
+- A sequência correta de eventos foi validada visualmente (LEDs) e via logs do console Helium.
+
+Historico de atividades:
+
+<img src="https://github.com/user-attachments/assets/d444c0dd-a143-436c-85ce-d580da6964d6" width="400"/>
+
+UPLINK_MIC:
+
+<img src="https://github.com/user-attachments/assets/ce09eea8-75aa-4c7a-a6f4-d9dbc1b365be" width="400"/>
+
+
+### 🌐 Console HeyIoT
+
+Foi utilizado o **console da HeyIoT** (alternativa brasileira ao Helium Console) para:
+
+- Cadastro e gerenciamento dos dispositivos
+- Configuração de Webhook para envio ao TagoIO
+- Monitoramento de eventos como Join Accept, Uplink e falhas
+
+<img src="https://github.com/user-attachments/assets/1a77ca92-715f-4eeb-ae37-0e4a458d7ed6" width="400"/>
+
+### 📶 Protocolo Proof-of-Coverage
+
+A Rede Helium utiliza o protocolo **PoC (Proof-of-Coverage)** para validar a atividade dos hotspots e garantir a integridade da rede descentralizada.
+
+Embora o projeto não utilize hotspot próprio, ele se beneficia da presença de **gateways públicos da rede**, eliminando a necessidade de infraestrutura local.
+
+### ✅ Conclusão
+
+- A conexão via Helium foi validada e mantida de forma estável após a configuração correta da sub-banda.
+- O uso de LEDs e logs simplificou o diagnóstico em campo.
+- A Helium se mostrou viável e robusta como backbone de comunicação para redes IoT de baixo consumo.
+
