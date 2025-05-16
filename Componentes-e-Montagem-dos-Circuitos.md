@@ -4,7 +4,7 @@ Esta página detalha os componentes utilizados em cada circuito (C1 e C2), suas 
 
 Este circuito foi projetado para **coletar dados de temperatura e umidade** usando o sensor DHT11 e transmitir via módulo LoRaWAN da Radioenge.
 
-### 📦 Componentes principais
+### Componentes principais
 - ESP32 DevKit v1
 - Sensor DHT11
 - Módulo LoRaWAN Radioenge RD49C (com antena)
@@ -13,7 +13,7 @@ Este circuito foi projetado para **coletar dados de temperatura e umidade** usan
 - Resistor de 10 kΩ no pino de dados do sensor DHT11
 - Jumpers, fonte externa e protoboard
 
-### 🔌 Ligações principais
+### Ligações principais
 - DHT11 → GPIO 13 (sinal), 5V e GND
 - RD49C → Alimentado em 5V, comunicação via UART GPIO 26 e 27
 - LED vermelho → GPIO 25 e GND
@@ -24,7 +24,7 @@ Este circuito foi projetado para **coletar dados de temperatura e umidade** usan
 
 Este circuito realiza **a leitura de corrente e tensão** utilizando o sensor INA3221. Os dados são utilizados para análise de consumo e validação da atividade do C1.
 
-### 📦 Componentes principais
+### Componentes principais
 - ESP32 DevKit v1
 - Sensor INA3221 (3 canais)
 - LED para sinalizar erro
@@ -33,7 +33,7 @@ Este circuito realiza **a leitura de corrente e tensão** utilizando o sensor IN
 - Carga simulada (ou circuito real)
 - Jumpers, fonte externa e protoboard
 
-### 🔌 Ligações principais
+### Ligações principais
 - INA3221 → Comunicação via I2C (SDA: GPIO 19, SCL: GPIO 21)
 - Alimentação → 5V para ESP32, 5V para INA3221
 - LED verde → GPIO 4 e GND
@@ -41,14 +41,14 @@ Este circuito realiza **a leitura de corrente e tensão** utilizando o sensor IN
 
 <img src="https://github.com/user-attachments/assets/cc622ce0-8e13-4053-ba06-912706e67c12" width="400"/>
 
-## 🧰 Observações
+## Observações
 
 - O RD49C é alimentado diretamente pelo ESP32 (máximo 5V)
 - O INA3221 requer alimentação separada (idealmente 5V para maior precisão)
 - O uso de LEDs foi útil para feedback visual durante os testes (join bem-sucedido, falhas, etc.)
 - Os dispositivos foram alimentados por banco USB ou fonte DC regulada
 
-## 🧠 Mais informações
+## Mais informações
 
 - Os códigos utilizados estão em [`firmware/src`](https://github.com/Gzanini/helium-iot-security/tree/main/firmware/src) 
 - A lógica de funcionamento dos circuitos é explicada na página [Firmware e Payload](./Firmware-e-Payload)
