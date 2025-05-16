@@ -1,7 +1,7 @@
 A sustentação da solução na nuvem foi realizada por meio de scripts executados na própria plataforma TagoIO. Esses scripts automatizam análises, geram variáveis de status e facilitam o monitoramento sem depender de servidores externos.
 
 
-### ⚙️ Scripts (Analysis) Desenvolvidos
+### Scripts (Analysis) Desenvolvidos
 
 | Script                          | Função                                                         |
 |-------------------------------|----------------------------------------------------------------|
@@ -14,7 +14,7 @@ A sustentação da solução na nuvem foi realizada por meio de scripts executad
 
 ---
 
-### 📊 Dashboards no-code
+### Dashboards no-code
 
 As variáveis geradas pelos scripts são exibidas em painéis com:
 
@@ -24,7 +24,7 @@ As variáveis geradas pelos scripts são exibidas em painéis com:
 - Histórico da última leitura (`last_success`)
 
 
-### 🔔 Alertas configuráveis
+### Alertas configuráveis
 
 A própria plataforma permite criar ações como:
 
@@ -32,13 +32,13 @@ A própria plataforma permite criar ações como:
 - Notificações push se `total_messages_today = 0`
 - Limites e filtros por data, unidade, ou valor das variáveis
 
-### 🧪 Testes de Sustentação
+### Testes de Sustentação
 
 - Foram simuladas falhas de conexão para testar a mudança automática de status.
 - A visualização em tempo real dos scripts facilitou o debug.
 - Dados recebidos manualmente também foram usados para validar os scripts.
 
-### 🧠 Por que migramos do GCP para o TagoIO?
+### Por que migramos do GCP para o TagoIO?
 
 A solução anterior com Google Cloud exigia:
 
@@ -46,17 +46,17 @@ A solução anterior com Google Cloud exigia:
 - Monitoramento e manutenção complexa
 - Custo e latência maiores
 
-O **TagoIO** ofereceu:
+O TagoIO ofereceu:
 
 - Recepção direta via Webhook da Helium
 - Processamento local via scripts
 - Dashboards embutidos
 - Redução de serviços intermediários
 
-### ✅ Conclusão
+### Conclusão
 
 - A sustentação da plataforma foi automatizada, visual, e sem dependência de backend.
 - A estrutura modular permite que novos sensores ou variáveis sejam adicionados com facilidade.
 - O uso do TagoIO reduziu drasticamente a complexidade e o tempo de resposta a falhas.
 
-📁 Scripts disponíveis no repositório: [`firmware/tago`](https://github.com/Gzanini/helium-iot-security/tree/main/firmware/tago)
+Scripts disponíveis no repositório: [`firmware/tago`](https://github.com/Gzanini/helium-iot-security/tree/main/firmware/tago)
