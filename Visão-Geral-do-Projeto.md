@@ -1,19 +1,19 @@
 Este projeto propõe a construção de uma solução IoT segura e eficiente baseada em comunicação de longo alcance e baixo consumo energético utilizando:
 
-- **Rede Helium**: uma infraestrutura descentralizada com base em blockchain e gateways públicos
-- **Protocolo LoRaWAN**: voltado para aplicações que exigem baixa taxa de transmissão e grande alcance
-- **Plataforma TagoIO**: para armazenamento, visualização e análise dos dados enviados
+- Rede Helium: uma infraestrutura descentralizada com base em blockchain e gateways públicos
+- Protocolo LoRaWAN: voltado para aplicações que exigem baixa taxa de transmissão e grande alcance
+- Plataforma TagoIO: para armazenamento, visualização e análise dos dados enviados
 
 
-## 🎯 Objetivo
+## Objetivo
 
-Investigar e implementar uma abordagem prática para aumentar a segurança em redes IoT, utilizando a **infraestrutura da rede Helium** com o protocolo **LoRaWAN**, explorando sua viabilidade em cenários reais com sensores de ambiente e monitoramento energético.
+Investigar e implementar uma abordagem prática para aumentar a segurança em redes IoT, utilizando a infraestrutura da rede Helium com o protocolo LoRaWAN, explorando sua viabilidade em cenários reais com sensores de ambiente e monitoramento energético.
 
-## 🧩 Componentes Principais
+## Componentes Principais
 
 O projeto é dividido em dois circuitos (C1 e C2):
 
-- **Circuito 1 (C1)**  
+- Circuito 1 (C1)
   🔹 Sensor DHT11  
   🔹 Módulo LoRaWAN Radioenge RD49C  
   🔹 Leitura de temperatura e umidade  
@@ -24,7 +24,7 @@ O projeto é dividido em dois circuitos (C1 e C2):
 
 
 
-- **Circuito 2 (C2)**  
+- Circuito 2 (C2)
   🔹 Sensor INA3221  
   🔹 Monitoramento de corrente e tensão  
   🔹 Estimativa de consumo energético  
@@ -34,12 +34,12 @@ O projeto é dividido em dois circuitos (C1 e C2):
 
 
 
-## 🏗️ Arquitetura Geral
+## Arquitetura Geral
 
 1. Leitura de sensores nos dispositivos embarcados (ESP32)
 2. Envio dos dados via LoRaWAN através da rede Helium
-3. Encaminhamento automático dos dados para o **TagoIO** via Webhook
-4. Execução de **scripts de análise** para monitorar status, consumo, e consistência dos dados
+3. Encaminhamento automático dos dados para o TagoIO via Webhook
+4. Execução de scripts de análise para monitorar status, consumo, e consistência dos dados
 5. Visualização em dashboards no-code com alertas e métricas diárias  
 
 
